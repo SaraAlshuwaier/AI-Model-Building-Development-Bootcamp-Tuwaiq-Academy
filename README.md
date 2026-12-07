@@ -6,7 +6,7 @@ This project predicts customers' next-month spending using supervised machine le
 
 The project was developed as part of the **AI Model Building & Development Bootcamp at Tuwaiq Academy**.
 
-## Business Problem
+## Problem Statement
 
 An e-commerce company aims to predict how much each customer will spend in October 2026 based on their historical purchasing behavior and customer characteristics.
 
